@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; manifest-src 'self'; worker-src 'self'; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'" />
+  <meta name="theme-color" content="#065f46" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Wealth" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="description" content="Wealth Builder: pay yourself first, track investments, grow savings. Works offline; your data stays on this device. Educational only, not financial advice." />
+  <meta name="format-detection" content="telephone=no" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png" />
+  <title>Wealth Builder</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <h1 id="pageTitle">Wealth Builder</h1>
+      <div class="monthbar" id="monthBar">
+        <button type="button" class="btn icon" data-act="month-prev" aria-label="Previous month">&#8249;</button>
+        <select id="monthSelect" aria-label="Month"></select>
+        <button type="button" class="btn icon" data-act="month-next" aria-label="Next month">&#8250;</button>
+      </div>
+    </header>
+    <main id="view"></main>
+  </div>
+
+  <nav class="tabbar" aria-label="Sections">
+    <div class="tabs">
+      <button type="button" class="tab" data-act="tab" data-tab="today"><span class="ti">&#9788;</span><span>Today</span></button>
+      <button type="button" class="tab" data-act="tab" data-tab="plan"><span class="ti">&#9776;</span><span>Plan</span></button>
+      <button type="button" class="tab" data-act="tab" data-tab="invest"><span class="ti">&#9652;</span><span>Invest</span></button>
+      <button type="button" class="tab" data-act="tab" data-tab="grow"><span class="ti">&#9650;</span><span>Grow</span></button>
+      <button type="button" class="tab" data-act="tab" data-tab="goals"><span class="ti">&#9873;</span><span>Goals</span></button>
+      <button type="button" class="tab" data-act="tab" data-tab="more"><span class="ti">&#8943;</span><span>More</span></button>
+    </div>
+  </nav>
+
+  <div id="sheetRoot"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <input type="file" id="importFile" class="sr-file" accept=".json,application/json" tabindex="-1" aria-hidden="true" />
+  <script src="js/app.js"></script>
+</body>
+</html>

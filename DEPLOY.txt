@@ -1,0 +1,7 @@
+Deploying Wealth Builder
+
+1. Run: python3 icons/decode-pngs.py   (recreates the PNG icons from icons/png.b64.json)
+2. Upload this folder to any static web host with HTTPS (index.html at the root).
+3. Open the site in Safari on iPhone, then Share > Add to Home Screen.
+
+No build step, no server code, no secrets. If you change any file, bump the cache name (wealth-builder-v1) in sw.js so phones pick up the update.
